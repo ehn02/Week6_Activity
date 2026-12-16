@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS Users (
+ Username TEXT PRIMARY KEY NOT NULL,
+ Salt VARBINARY(16) NOT NULL CHECK(length(Salt)=16),
+ Hash VARBINARY(32) NOT NULL CHECK(length(Hash)=32)
+);
+CREATE TABLE IF NOT EXISTS Students (
+ Owner TEXT NOT NULL REFERENCES Users(Username),
+ Name TEXT NOT NULL,
+ Course TEXT NOT NULL,
+ UNIQUE(Owner, Name, Course)
+);
