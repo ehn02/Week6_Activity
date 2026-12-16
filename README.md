@@ -26,10 +26,3 @@ Run `dotnet run --project Roster.csproj -- --check` with the SDK or append `--ch
 3. Export CSV and open in Excel. Verify two headers and the complete name in one cell. If regional settings differ, import as UTF-8 with comma delimiter and record that issue.
 4. Change the title, set project Version to 1.0.1 and ApplicationVersion to 1.0.1.0. Publish again and refresh the same installation source. Launch from Start and record whether an update was offered or applied before startup. Verify the new title and saved data.
 5. For screen share prepare the repository, installer folder, installed app, redacted log and [maintenance plan](Maintenance.md). Demonstrate steps 2–3 and the version, then explain priority, the pilot and republishing the last good code with a higher version.
-
-| Test | Expected | Actual / date / issue |
-|---|---|---|
-| Clean account | Setup and Start menu launch | Pending SDK |
-| Installed save and error | Course restored and failure logged | Pending install |
-| Excel | Name stays in one cell | Pending |
-| Upgrade | Updated title and retained rows | Pending second publish |
