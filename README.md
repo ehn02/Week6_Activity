@@ -1,6 +1,4 @@
-﻿# Butial Week 6 | Course roster
-
-The starting solution was empty. This standalone example uses Windows SQLite and creates its own tables from the embedded schema.sql on first launch. No separate database server or default account is needed.
+﻿# Butial Week 6
 
 ## Run
 
